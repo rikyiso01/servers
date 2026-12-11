@@ -8,7 +8,7 @@ mod bob "./bob/justfile"
 export HETZNER := "riccardoisola.dev"
 export TUNNEL_PORT := "2222"
 export DECK := "deck.local"
-export COMET := "comet.local"
+export COMET := "homeassistant.riccardoisola.dev"
 export TUNNEL_PUBLIC_KEY := "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINrQsF6TsAtOiah3rNAxpw+MExQyHUCJOwFgAXMdSXi8"
 export TUNNEL_USER := "tunnel"
 
