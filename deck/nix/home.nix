@@ -254,6 +254,7 @@
       "org.yuzu_emu.yuzu"
       "page.codeberg.dnkl.foot"
       "tv.kodi.Kodi"
+      "io.freetubeapp.FreeTube"
     ]
     ++
     [{ appId = "org.gnome.Nautilus.Devel"; origin = "gnome-nightly"; }];
